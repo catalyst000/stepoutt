@@ -28,6 +28,7 @@ Your journey begins with StepOutt.</Text>
             <MotionButton  as={Link} to="/Tours" bg="green" outline="none"
              border="none" h="40px" p="0 4em  0 4em"
               color="white"
+              alt="explore button"
                       bgImage="url('/footlogo-removebg-preview.webp')"
                transition="all 0.3s ease-in-out"
                _hover={{bg:"#39FF14"}}
