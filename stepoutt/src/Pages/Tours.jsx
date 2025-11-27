@@ -83,9 +83,11 @@ const Tours = () => {
               <Text fontSize="sm" fontWeight="bold" mb={2}>
                 Duration: {tour.duration} | Price: {tour.price}
               </Text>
-              <Button size="sm" colorScheme="green" variant="outline">
-                Book Now
-              </Button>
+              <Box colorScheme="green" border="1px solid green" w="fit-content" p="0.2rem" color="green" borderRadius="5px">
+                <Link as="button" to="/Form" fontSize="sm"  variant="outline" >
+                  Book Now
+                </Link>
+              </Box>
             </Box>
           </MotionBox>
         ))}

@@ -1,6 +1,7 @@
 import { Box, Button, Flex, Text } from '@chakra-ui/react'
 import Navbar from './Navbar'
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 const MotionButton = motion.create(Button)
 
 const Hero = () => {
@@ -24,7 +25,7 @@ const Hero = () => {
              textAlign="center">Find peace, adventure, and beauty in every step you take.
 Your journey begins with StepOutt.</Text>
 
-            <MotionButton  as="a" to="/Tours" bg="green" outline="none"
+            <MotionButton  as={Link} to="/Tours" bg="green" outline="none"
              border="none" h="40px" p="0 4em  0 4em"
               color="white"
                       bgImage="url('/footlogo-removebg-preview.webp')"
