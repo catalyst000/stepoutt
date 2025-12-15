@@ -6,7 +6,7 @@ const MotionButton = motion.create(Button)
 
 const Hero = () => {
   return (
-    <Box w="100%" h="80vh" minH="fit-content" bgImage="url('/image.jpg')" bgSize="cover" bgPosition="center" 
+    <Box w="100%" h="80vh" minH="fit-content" loading="eager" bgImage="url('/hero-image.webp')" bgSize="cover" bgPosition="center" 
     border="4px solid white"
      borderRadius="20px"
       p="1rem">

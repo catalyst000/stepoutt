@@ -9,7 +9,7 @@ export default function AdventureCTA() {
     <Box
       w="100%"
       h={{ base: "300px", md: "400px" }}
-      bgImage="url('/CTAbgimage.jpg')" 
+      bgImage="url('/CTAbgimage.webp')" 
       bgSize="cover"
       bgPosition="center"
       bgRepeat="no-repeat"
