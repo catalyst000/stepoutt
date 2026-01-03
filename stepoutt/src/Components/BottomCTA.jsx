@@ -1,4 +1,4 @@
-import { Box, Text, Button } from "@chakra-ui/react";
+import { Box, Text, Button, Image } from "@chakra-ui/react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
@@ -9,10 +9,6 @@ export default function AdventureCTA() {
     <Box
       w="100%"
       h={{ base: "300px", md: "400px" }}
-      bgImage="url('/CTAbgimage.webp')" 
-      bgSize="cover"
-      bgPosition="center"
-      bgRepeat="no-repeat"
       position="relative"
       display="flex"
       flexDirection="column"
@@ -20,32 +16,50 @@ export default function AdventureCTA() {
       alignItems="center"
       textAlign="center"
       px="1rem"
-      _after={{
-        content: '""',
-        position: "absolute",
-        top: 0,
-        left: 0,
-        w: "100%",
-        h: "100%",
-        bg: "rgba(0,0,0,0.4)", // dark overlay
-        zIndex: 0,
-      }}
+      overflow="hidden"
     >
+      {/* Eager-loaded background image */}
+      <Image
+        src="/CTAbgimage.webp"
+        alt="CTA Background"
+        objectFit="cover"
+        w="100%"
+        h="100%"
+        position="absolute"
+        top="0"
+        left="0"
+        zIndex={0}
+        loading="lazy"
+      />
+
+      {/* Dark overlay */}
+      <Box
+        position="absolute"
+        top={0}
+        left={0}
+        w="100%"
+        h="100%"
+        bg="rgba(0,0,0,0.4)"
+        zIndex={1}
+      />
+
+      {/* Text content */}
       <Text
         fontSize={{ base: "lg", md: "2xl" }}
         fontWeight="bold"
         color="white"
         mb="2rem"
-        zIndex={1}
+        zIndex={2}
       >
         Your Next Adventure Awaits — Discover beautiful destinations
         and unforgettable experiences today.
       </Text>
 
+      {/* Motion button */}
       <MotionButton
-        zIndex={1}
         as={Link}
         to="/Tours"
+        zIndex={2}
         bg="green"
         color="white"
         px="2.5rem"
@@ -54,6 +68,9 @@ export default function AdventureCTA() {
         _hover={{ bg: "#39FF14" }}
         whileHover={{ scale: 1.05 }}
         bgImage="url('/footlogo-removebg-preview.webp')"
+        bgRepeat="no-repeat"
+        bgPos="center"
+        bgSize="contain"
       >
         Book a Tour
       </MotionButton>

@@ -125,6 +125,7 @@ const Gallery = () => {
               objectFit="cover"
               w="100%"
               h="250px"
+              loading="eager"
             />
           </MotionBox>
         ))}
